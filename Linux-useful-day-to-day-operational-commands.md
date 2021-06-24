@@ -1,4 +1,4 @@
-### How to check an application is running or not on Linux platform
+### How to check an application is running or not on Linux machine
 ```
 sudo service <service-name> status
 or
