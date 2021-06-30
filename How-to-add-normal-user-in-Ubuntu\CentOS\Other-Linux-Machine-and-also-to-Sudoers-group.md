@@ -30,12 +30,12 @@ That's all it is done. Now, logout and login in back with the newly created user
 If you want to add this newly created usernam1 into Sudoers group. so, you can execute root privilege command.
 
 ```
-$usermod -aG sudo username1
+#usermod -aG sudo username1
 ```
 
 To ensure the new user has sudo privileges, run the whoami command.
 ```
-$sudo whoami
+#sudo whoami
 [sudo] password for username1:
 ```
 output:
